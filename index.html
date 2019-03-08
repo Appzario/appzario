@@ -1,10 +1,136 @@
 <!DOCTYPE html>
 <html>
 <head>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta name ="description" content = "A software development company that builds iOS, Android, and Web applications.">
+	<meta charset="UTF-8">
 	<meta name="google-site-verification" content="lU0ZgkVhtrU43JnER-jQ_24DDdLGuLmzv3DcN9-OV7g" />
 	<title>Appzario</title>
+	<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link href="https://fonts.googleapis.com/css?family=Rubik" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="styles.css">
+	<script type="text/javascript" src="https://code.jquery.com/jquery-2.1.4.js"></script>
+	<script type="text/javascript" src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
 </head>
 <body>
-Appzario!
+	<div class ="container">
+		<nav class = "navbar navbar-inverse navbar-fixed-top">
+			<div class = "container">
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+				        <span class="sr-only">Toggle navigation</span>
+				        <span class="icon-bar"></span>
+				        <span class="icon-bar"></span>
+				        <span class="icon-bar"></span>
+		      		</button>
+					<a href ="#intro" class="navbar-brand">APPZARIO</a>
+				</div>
+				<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+					<ul class ="nav navbar-nav navbar-right">
+						<li><a href="#aboutme">ABOUT US</a></li>
+						<li><a href="#ourapps">OUR APPS</a></li>
+						<li><a href="#contact">CONTACT US</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</div>
+
+	<section class = "aboutme"><a name = "aboutme"></a>
+		<div class = "content">
+			<div class = "container">
+				<div class = "row">
+					<div class = "col-sm-12">
+						<h1 class ="heading">About Us</h1>
+						<p>Appzario is a software development company that builds iOS, Android, and Web applications. Most notably, we are the company behind Reminderbase, an easy-to-use application that allows you to send scheduled email and/or text message reminders to your customers and others. Please contact us below if you're interested in learning more about our apps and company!</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class = "ourapps"><a name = "ourapps"></a>
+		<div class = "content">
+			<div class = "container">
+				<div class = "row">
+					<div class = "col-sm-12">
+						<h1 class ="heading">Our Apps</h1>
+						<div class = "col-xs-12 col-sm-4 center iconRow"><img class = "iconImage" src = "images/reminderbaseLogo.png">
+							<div class = "iconText"><b>Reminderbase</b></div>
+						</div>
+						<div class = "row" id = "nobottom">
+							<div class = "col-xs-12">
+								<h3>An easy-to-use application that allows you to send scheduled email and/or text message reminders to your customers and others</h3>
+							</div>
+						</div>
+						<div class = "row" id = "notop">
+							<div class = "col-xs-12 col-sm-8">
+								<div class = "col-xs-4">
+									<a href = "https://itunes.apple.com/app/id1438382574"><img id = "appstoreImage" class="img-responsive" src = "images/appStoreIcon.png"></a>
+								</div>
+								<div class = "col-xs-4">
+									<a href = "https://play.google.com/store/apps/details?id=com.michaelwodka.reminderbase"><img id = "googlePlayImage" class="img-responsive" src = "images/googlePlayIcon.png"></a>
+								</div>
+								<div class = "col-xs-4">
+									<a href = "https://www.reminderbase.com"><img id = "webImage" class="img-responsive" src = "images/webIcon.png"></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class = "contact"><a name = "contact"></a>
+		<div class = "content">
+			<div class = "container">
+				<div class = "row contacter">
+					<div class = "col-sm-6 col-sm-offset-3">
+						<h1 class ="heading">Contact</h1>
+						<p id = "contactp">If you want to learn more about our apps or company, please contact us!</p>
+					</div> 
+				</div>
+
+			   <form action="https://formspree.io/michaelwodka12@gmail.com" method = "POST">
+			    	<div class="form-group row first">
+			      		<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
+			        		<input type="text" class="form-control" placeholder="Name" name = "name" required>
+			      		</div>
+			    	</div>
+			    	<div class="form-group row">
+			      		<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
+			        		<input type="email" class="form-control" placeholder="Email" id = "email" name="_replyto" required>
+			      		</div>
+			    	</div>
+			  		<div class="form-group row">
+			      		<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
+			        		<input type="text" class="form-control" placeholder="Subject" name="_subject" required>
+			      		</div>
+			    	</div>
+			    	<div class="form-group row">
+			      		<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
+			        		<textarea class="form-control" rows="12" placeholder="Message" name = "message" required></textarea>
+			      		</div>
+			    	</div>
+			        <div class="form-group row">
+				      	<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
+				        	<button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+				      	</div>
+				    </div>
+				</form>
+			</div>
+		</div>
+	</section>
+	<script>
+		$('a').click(function(){
+		    $('html, body').animate({
+		        scrollTop: $('[name="' + $.attr(this, 'href').substr(1) + '"]').offset().top
+		    }, 500);
+		    return false;
+		});
+
+	</script>
 </body>
 </html>
