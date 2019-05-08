@@ -49,29 +49,17 @@ and (max-device-width : 1024px){
 	color: white;
 }
 
-.header1{
-	font-size: 64px;
-	font-weight: 800;
-	margin-bottom: 20px;
-	margin-top: 125px;
-}
-
-.header2{
-	font-size: 28px;
-	font-weight: 800;
-}
-
 h3{
 	font-size: 20px;
 	font-weight: 800;
 }
 
-.aboutme{
+.aboutus{
 	background: linear-gradient(to right, rgb(20, 136, 204), rgb(43, 50, 178));
   	text-align: left;
   	font-size:18px;
   	height: 65vh;
-  	padding-top: 125px;
+  	padding-top: 150px;
 }
 
 .ourapps{
@@ -83,33 +71,7 @@ h3{
 
 .row{
 	margin-top: 75px;
-	margin-bottom: 75px;
-}
-
-.thumbnail{
-	background: transparent;
-	border: none;
-}
-
-.thumbnail>img{
-    position: relative;
-    float: middle;
-    width:  400px;
-    height: 200px;
-    background-position: 50% 50%;
-    background-repeat: no-repeat;
-    background-size: cover;
-    margin-top:30px;
-}
-
-#ProfilePic{
-	width:  250px;
-    height: 250px;
-    border-radius: 50%;
-    float: right;
-    margin-right: 40px;
-    margin-top: 10px;
-    margin-bottom: 20px;
+	margin-bottom: 25px;
 }
 
 .heading{
@@ -127,72 +89,10 @@ p + p{
 	margin-top: 20px;
 }
 
-div.caption{
-	margin-top: 40px;
-	text-align: center;
-}
-
-.profilecap{
-	font-weight: 800;
-	font-size: 14px;
-	margin-left: 20px;
-	margin-top: 0px;
-	color: white;
-}
-
-.skills{
-	background: url("images\\marius-masalar-132751.jpg") no-repeat center center;
-	background-size: cover;
-	background-position:50% 50%;
-    background-attachment: fixed;
-  	text-align: left;
-  	font-size:18px;
-}
-
-@media (max-width:640px) {
-  .skills {
-    background-attachment:initial;
-  }
-}
-
-
-.skills .content{
-	color:black;
-}
-
-.outerbox {
-    width: 110px;
-    height: 110px;
-    text-align: center;
-    line-height:110px;
-    color: black;
-    border-radius: 30%;
-    margin-top: 30px;
-    margin-left: 0px;
-    background: #cccccc;
-    box-shadow: 10px 10px 5px #888888;
-  }
-
-.portfolio{
-	background: linear-gradient(to right, rgb(20, 136, 204), rgb(43, 50, 178));
-  	text-align: left;
-  	font-size:18px;
-}
-
 .contact{
     background: linear-gradient(to right, rgb(20, 136, 204), rgb(43, 50, 178));
   	text-align: center;
   	font-size:18px;
-}
-
-.nopadding{
-	padding:0;
-	margin: 0;
-}
-
-.footer{
-	background: black;
-	height: 10vh;
 }
 
 .row.contacter{
@@ -219,23 +119,16 @@ div.caption{
 	font-weight: 800;
 }
 
-.fa{
-	color: white;
-	margin-left: 20px;
-	margin-top: 0px;
-}
-
-.desktopimg{
-	max-height: 200px;
-	max-width: 200px;
-}
-
 #appstoreImage{
 	padding-top: 10px;
 }
 
 #googlePlayImage{
 	padding-top: 10px;
+}
+
+#webImage {
+	padding-top: 5px;
 }
 
 .iconText {
