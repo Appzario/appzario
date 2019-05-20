@@ -120,15 +120,18 @@ p + p{
 }
 
 #appstoreImage{
-	padding-top: 10px;
+    padding-top: 10px;
+	max-width: 300px;
 }
 
 #googlePlayImage{
-	padding-top: 10px;
+    padding-top: 10px;
+	max-width: 300px;;
 }
 
 #webImage {
-	padding-top: 5px;
+    padding-top: 10px;
+	max-width: 300px;
 }
 
 .iconText {
@@ -156,6 +159,11 @@ p + p{
 }
 
 #notop{
+	margin-top: 25px;
+}
+
+#notopbottom {
+	margin-bottom: 0px;
 	margin-top: 25px;
 }
 
