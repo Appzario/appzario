@@ -24,7 +24,7 @@
 				        <span class="icon-bar"></span>
 				        <span class="icon-bar"></span>
 		      		</button>
-					<a href ="#intro" class="navbar-brand">APPZARIO</a>
+					<a href ="#aboutus" class="navbar-brand">APPZARIO</a>
 				</div>
 				<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
 					<ul class ="nav navbar-nav navbar-right">
@@ -37,7 +37,7 @@
 		</nav>
 	</div>
 
-	<section class = "aboutus"><a name = "aboutme"></a>
+	<section class = "aboutus" id = "aboutus">
 		<div class = "content">
 			<div class = "container">
 				<div class = "row">
@@ -50,7 +50,7 @@
 		</div>
 	</section>
 
-	<section class = "ourapps"><a name = "ourapps"></a>
+	<section class = "ourapps" id = "ourapps">
 		<div class = "content">
 			<div class = "container">
 				<div class = "row" id = "nobottom">
@@ -100,7 +100,7 @@
 		</div>
 	</section>
 
-	<section class = "contact"><a name = "contact"></a>
+	<section class = "contact" id = "contact">
 		<div class = "content">
 			<div class = "container">
 				<div class = "row contacter">
@@ -141,13 +141,10 @@
 		</div>
 	</section>
 	<script>
-		$('a').click(function(){
-		    $('html, body').animate({
-		        scrollTop: $('[name="' + $.attr(this, 'href').substr(1) + '"]').offset().top
-		    }, 500);
-		    return false;
+		// Collapse the mobile menu after choosing a section.
+		$('.navbar a[href^="#"]').on('click', function(){
+			$('.navbar-collapse.in').collapse('hide');
 		});
-
 	</script>
 </body>
 <footer>

@@ -1,8 +1,16 @@
+html{
+	scroll-behavior: smooth;
+}
+
+section{
+	scroll-margin-top: 50px;
+}
+
 body{
 	background-color: black;
 	overflow-y: scroll;
 	overflow-x: hidden;
-	font-family: 'Rubick', sans-serif;
+	font-family: 'Rubik', sans-serif;
 }
 
 .navbar{
@@ -11,13 +19,13 @@ body{
 
 .navbar-inverse .navbar-brand{
 	color: white;
-	font-family: 'Rubick', sans-serif;
+	font-family: 'Rubik', sans-serif;
 	font-weight: 900;
 }
 
 .navbar-inverse .navbar-nav>li>a{
 	color: white;
-	font-family: 'Rubick', sans-serif;
+	font-family: 'Rubik', sans-serif;
 	font-weight: 900;
 }
 
