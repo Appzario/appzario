@@ -1,153 +1,147 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<meta name ="description" content = "A software development company that builds iOS, Android, and Web applications.">
 	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Appzario · iOS, Android and web app development</title>
+	<meta name="description" content="Appzario is a software development company that builds iOS, Android and web applications, including the AR apps Noteshare AR and Wall Paint.">
 	<meta name="google-site-verification" content="lU0ZgkVhtrU43JnER-jQ_24DDdLGuLmzv3DcN9-OV7g" />
-	<title>Appzario</title>
-	<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-	<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-	<link href="https://fonts.googleapis.com/css?family=Rubik" rel="stylesheet">
-	<link rel="stylesheet" type="text/css" href="styles.css">
-	<script type="text/javascript" src="https://code.jquery.com/jquery-2.1.4.js"></script>
-	<script type="text/javascript" src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+	<meta property="og:title" content="Appzario">
+	<meta property="og:description" content="Appzario designs and builds apps for iOS, Android and the web.">
+	<meta property="og:url" content="https://appzario.com/">
+	<meta name="theme-color" content="#0a0d14">
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%231488cc'/%3E%3Cstop offset='1' stop-color='%232b32b2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial' font-weight='700' font-size='38' text-anchor='middle' fill='white'%3EA%3C/text%3E%3C/svg%3E">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+	<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-	<div class ="container">
-		<nav class = "navbar navbar-inverse navbar-fixed-top">
-			<div class = "container">
-				<div class="navbar-header">
-					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
-				        <span class="sr-only">Toggle navigation</span>
-				        <span class="icon-bar"></span>
-				        <span class="icon-bar"></span>
-				        <span class="icon-bar"></span>
-		      		</button>
-					<a href ="#aboutus" class="navbar-brand">APPZARIO</a>
-				</div>
-				<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-					<ul class ="nav navbar-nav navbar-right">
-						<li><a href="#aboutus">ABOUT US</a></li>
-						<li><a href="#ourapps">OUR APPS</a></li>
-						<li><a href="#contact">CONTACT US</a></li>
-					</ul>
-				</div>
-			</div>
-		</nav>
-	</div>
-
-	<section class = "aboutus" id = "aboutus">
-		<div class = "content">
-			<div class = "container">
-				<div class = "row">
-					<div class = "col-sm-12">
-						<h1 class ="heading">About Us</h1>
-						<p>Appzario is a software development company that builds iOS, Android, and web applications. Please contact us below if you're interested in learning more about our apps and company!</p>
-					</div>
-				</div>
-			</div>
+	<header class="nav">
+		<div class="wrap nav-inner">
+			<a href="#top" class="brand">Appzario</a>
+			<nav aria-label="Main">
+				<a href="#apps">Apps</a>
+				<a href="#about">About</a>
+				<a href="#contact" class="nav-cta">Contact</a>
+			</nav>
 		</div>
-	</section>
+	</header>
 
-	<section class = "ourapps" id = "ourapps">
-		<div class = "content">
-			<div class = "container">
-				<div class = "row" id = "nobottom">
-					<div class = "col-sm-12">
-						<h1 class ="heading">Our Apps</h1>
+	<main id="top">
+		<section class="hero">
+			<div class="wrap hero-inner">
+				<div class="hero-copy reveal">
+					<p class="eyebrow">Appzario LLC</p>
+					<h1>We design and build <span class="grad">apps</span> for iOS, Android and the web.</h1>
+					<p class="lede">Appzario is a software development company. We take apps from idea to launch on phones, tablets and the browser, including augmented reality apps like Wall Paint and Noteshare AR.</p>
+					<div class="hero-actions">
+						<a href="#apps" class="btn btn-primary">See our apps</a>
+						<a href="#contact" class="btn btn-ghost">Get in touch</a>
 					</div>
 				</div>
-				<div class = "row" id = "notopbottom">
-					<div class = "col-sm-12">
-						<div class = "col-xs-12 center iconRow"><img class = "iconImage" src = "images/noteshareLogo.png">
-							<div class = "iconText"><b>Noteshare AR</b></div>
-						</div>
-						<div class = "row" id = "nobottom">
-							<div class = "col-xs-12">
-								<h3>An augmented reality app that allows you to create and share notes in the physical world with other iOS users.</h3>
-							</div>
-						</div>
-						<div class = "row" id = "notopbottom">
-							<div class = "col-xs-12 col-sm-8">
-								<div class = "col-xs-12 col-md-4">
-									<a href = "https://itunes.apple.com/us/app/noteshare-ar/id1462567111"><img id = "appstoreImage" class="img-responsive" src = "images/appStoreIcon.png"></a>
+				<div class="hero-art reveal" aria-hidden="true">
+					<div class="glow"></div>
+					<div class="tile tile-a"><img src="images/icon-wallpaint.png" alt=""></div>
+					<div class="tile tile-b"><img src="images/icon-noteshare.png" alt=""></div>
+				</div>
+			</div>
+		</section>
+
+		<section id="apps" class="section">
+			<div class="wrap">
+				<div class="section-head reveal">
+					<p class="eyebrow">Our apps</p>
+					<h2>Made for the world around you</h2>
+				</div>
+
+				<div class="apps">
+					<article class="app-row reveal">
+						<div class="app-body">
+							<div class="app-title">
+								<div class="icon"><img src="images/icon-wallpaint.png" alt=""></div>
+								<div>
+									<h3>Wall Paint</h3>
+									<p class="app-tag">Augmented reality · iOS</p>
 								</div>
 							</div>
+							<p>An augmented reality app that lets you paint your walls with a variety of colors, so you can see a new look before you pick up a brush.</p>
+							<a class="badge" href="https://apps.apple.com/us/app/wall-paint/id1459322516"><img src="images/appStoreIcon.png" alt="Download Wall Paint on the App Store" width="162" height="48"></a>
 						</div>
-					</div>
-				</div>
-				<div class = "row" id = "notop">
-					<div class = "col-sm-12">
-						<div class = "col-xs-12 center iconRow"><img class = "iconImage" src = "images/wallpaintLogo.png">
-							<div class = "iconText"><b>Wall Paint</b></div>
+						<div class="shot">
+							<img src="images/screens/wallpaint-2.jpg" alt="Wall Paint: previewing paint in a room" width="450" height="978" loading="lazy">
 						</div>
-						<div class = "row" id = "nobottom">
-							<div class = "col-xs-12">
-								<h3>An augmented reality app that allows you to paint your walls with a variety of colors.</h3>
-							</div>
-						</div>
-						<div class = "row" id = "notopbottom">
-							<div class = "col-xs-12 col-sm-8">
-								<div class = "col-xs-12 col-md-4">
-									<a href = "https://itunes.apple.com/us/app/wall-paint/id1459322516"><img id = "appstoreImage" class="img-responsive" src = "images/appStoreIcon.png"></a>
+					</article>
+
+					<article class="app-row app-row-flip reveal">
+						<div class="app-body">
+							<div class="app-title">
+								<div class="icon"><img src="images/icon-noteshare.png" alt=""></div>
+								<div>
+									<h3>Noteshare AR</h3>
+									<p class="app-tag">Augmented reality · iOS</p>
 								</div>
 							</div>
+							<p>An augmented reality app that lets you create notes in the physical world and share them with other iOS users.</p>
+							<a class="badge" href="https://apps.apple.com/us/app/noteshare-ar/id1462567111"><img src="images/appStoreIcon.png" alt="Download Noteshare AR on the App Store" width="162" height="48"></a>
 						</div>
+						<div class="shot shot-b">
+							<img src="images/screens/noteshare-1.jpg" alt="Noteshare AR: sticky notes placed around a room" width="450" height="978" loading="lazy">
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="section">
+			<div class="wrap about reveal">
+				<p class="eyebrow">About us</p>
+				<h2>Who we are</h2>
+				<p>Appzario is a software development company that builds iOS, Android, and web applications. Get in touch if you'd like to learn more about our apps or our company.</p>
+			</div>
+		</section>
+
+		<section id="contact" class="section">
+			<div class="wrap">
+				<div class="contact-card reveal">
+					<div class="contact-copy">
+						<p class="eyebrow">Contact</p>
+						<h2>Questions or app support?</h2>
+						<p>Send us a message and we'll get back to you. You can also email <a href="mailto:info@appzario.com">info@appzario.com</a>.</p>
 					</div>
+					<form class="contact-form" action="https://formspree.io/info@appzario.com" method="POST">
+						<label>Name<input type="text" name="name" autocomplete="name" required></label>
+						<label>Email<input type="email" name="_replyto" autocomplete="email" required></label>
+						<label class="full">Subject<input type="text" name="_subject" required></label>
+						<label class="full">Message<textarea name="message" rows="5" required></textarea></label>
+						<button type="submit" class="btn btn-primary full">Send message</button>
+					</form>
 				</div>
 			</div>
-		</div>
-	</section>
+		</section>
+	</main>
 
-	<section class = "contact" id = "contact">
-		<div class = "content">
-			<div class = "container">
-				<div class = "row contacter">
-					<div class = "col-sm-6 col-sm-offset-3">
-						<h1 class ="heading">Contact</h1>
-						<p id = "contactp">If you want to learn more about our apps or need app support, please contact us!</p>
-					</div> 
-				</div>
-
-			   <form action="https://formspree.io/info@appzario.com" method = "POST">
-			    	<div class="form-group row first">
-			      		<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
-			        		<input type="text" class="form-control" placeholder="Name" name = "name" required>
-			      		</div>
-			    	</div>
-			    	<div class="form-group row">
-			      		<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
-			        		<input type="email" class="form-control" placeholder="Email" id = "email" name="_replyto" required>
-			      		</div>
-			    	</div>
-			  		<div class="form-group row">
-			      		<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
-			        		<input type="text" class="form-control" placeholder="Subject" name="_subject" required>
-			      		</div>
-			    	</div>
-			    	<div class="form-group row">
-			      		<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
-			        		<textarea class="form-control" rows="12" placeholder="Message" name = "message" required></textarea>
-			      		</div>
-			    	</div>
-			        <div class="form-group row">
-				      	<div class="col-sm-4 col-sm-offset-4 col-xs-12 col-xs-offset-0">
-				        	<button type="submit" class="btn btn-primary btn-lg">Send Message</button>
-				      	</div>
-				    </div>
-				</form>
-			</div>
+	<footer class="footer">
+		<div class="wrap footer-inner">
+			<span>&copy; 2026 Appzario LLC</span>
+			<nav aria-label="Legal">
+				<a href="/privacy-policy.html">Privacy Policy</a>
+				<a href="/terms-of-service.html">Terms of Service</a>
+			</nav>
 		</div>
-	</section>
+	</footer>
+
 	<script>
-		// Collapse the mobile menu after choosing a section.
-		$('.navbar a[href^="#"]').on('click', function(){
-			$('.navbar-collapse.in').collapse('hide');
-		});
+		// Fade sections in as they scroll into view; content stays visible without JS.
+		(function(){
+			var items = document.querySelectorAll('.reveal');
+			if (!('IntersectionObserver' in window)) { items.forEach(function(el){ el.classList.add('in'); }); return; }
+			var io = new IntersectionObserver(function(entries){
+				entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+			}, { rootMargin: '0px 0px -8% 0px' });
+			items.forEach(function(el){ io.observe(el); });
+		})();
 	</script>
 </body>
-<footer>
-	&#169; 2026 Appzario LLC · <a href = "/privacy-policy.html">Privacy Policy</a> · <a href = "/terms-of-service.html">Terms of Service</a>
-</footer>
 </html>
