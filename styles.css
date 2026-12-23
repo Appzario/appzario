@@ -219,7 +219,7 @@ p { margin: 0; }
 .tile img { width: 100%; height: 100%; object-fit: cover; }
 
 .tile-a { top: 0; left: 6%; transform: rotate(-8deg); animation: float 7s ease-in-out infinite; }
-.tile-b { top: 92px; right: 2%; transform: rotate(7deg); animation: float 7s ease-in-out -3.5s infinite; }
+.tile-b { background: #0a5491; top: 92px; right: 2%; transform: rotate(7deg); animation: float 7s ease-in-out -3.5s infinite; }
 .tile-c { background: #0f5c4f; bottom: 0; left: 14%; transform: rotate(-4deg); animation: float 7s ease-in-out -5s infinite; }
 
 @keyframes float {
@@ -338,6 +338,7 @@ p { margin: 0; }
 }
 
 .icon-green { background: #0f5c4f; }
+.icon-blue { background: #0a5491; }
 
 .icon img { width: 100%; height: 100%; object-fit: cover; }
 
