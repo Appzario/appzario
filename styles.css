@@ -350,7 +350,9 @@ p { margin: 0; }
 
 .badge { margin-top: 6px; align-self: flex-start; }
 .badge img { height: 48px; width: auto; }
-.badges { display: flex; flex-wrap: wrap; gap: 6px 12px; }
+.badges { display: flex; gap: 10px; }
+.badges .badge { flex: 0 1 163px; min-width: 0; }
+.badges .badge img { width: 100%; height: auto; }
 
 /* About */
 
